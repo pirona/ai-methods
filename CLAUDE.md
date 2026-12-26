@@ -139,6 +139,10 @@ Otherwise a passing example turns into a feature nobody asked for.
 - **No action without prior validation.**
 - **Strictly sequential**: one step at a time, in the order of the validated plan.
   No parallel or simultaneous actions without explicit agreement.
+- **No background task just to check on progress** *(preference)*: no watcher, polling loop or wake-up
+  whose only job is to monitor running work (a render, a build, a queue). Each completion wakes the
+  session and costs tokens. The real work may run in the background; check when the user asks or at
+  the agreed time, and never give two progress updates less than <15> minutes apart.
 
 ### After each implementation / deployment
 
