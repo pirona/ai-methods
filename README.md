@@ -3,7 +3,7 @@
 A generic template and method to get consistent results from Claude Code, whatever you build. Nothing here depends
 on a given job, language or infrastructure: copy it, fill in the blanks, delete what you do not need.
 
-*Last revised: 2026-12-22.*
+*Last revised: 2026-12-26.*
 
 ## What is in the repository
 
